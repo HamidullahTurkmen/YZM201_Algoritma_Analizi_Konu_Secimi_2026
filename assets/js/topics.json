@@ -1,0 +1,2102 @@
+[
+  {
+    "id": 1,
+    "category": "Oyun ve bulmaca",
+    "title": "Sudoku çözen program",
+    "description": "9×9 Sudoku tahtasındaki boş hücreleri kurallara uygun rakamlarla dolduran bir çözücü geliştir.",
+    "url": "https://leetcode.com/problems/sudoku-solver/",
+    "organization": "Araştırma kaynağı",
+    "method": "Backtracking",
+    "doi": ""
+  },
+  {
+    "id": 2,
+    "category": "Oyun ve bulmaca",
+    "title": "Wordle kelime tahmin algoritması",
+    "description": "Harflerin doğru, yanlış veya farklı konumda olması bilgisine göre olası kelimeleri eleyen bir tahmin sistemi geliştir.",
+    "url": "https://en.wikipedia.org/wiki/Wordle",
+    "organization": "Araştırma kaynağı",
+    "method": "Filtering",
+    "doi": ""
+  },
+  {
+    "id": 3,
+    "category": "Oyun ve bulmaca",
+    "title": "8-Puzzle bulmaca çözücü",
+    "description": "3×3 tahtadaki kaydırılabilir taşları hedef dizilime en az hamleyle ulaştıran bir çözücü geliştir.",
+    "url": "https://www.cs.princeton.edu/courses/archive/spring18/cos226/assignments/8puzzle/index.html",
+    "organization": "Araştırma kaynağı",
+    "method": "A*",
+    "doi": "https://doi.org/10.1109/TSSC.1968.300136"
+  },
+  {
+    "id": 4,
+    "category": "Oyun ve bulmaca",
+    "title": "Pac-Man hayaletlerinin karakteri takip etmesi",
+    "description": "Bir labirentte hayaletin oyuncuya ulaşmak için izleyeceği yolu hesapla.",
+    "url": "https://pacman.holenet.info/",
+    "organization": "Araştırma kaynağı",
+    "method": "Pathfinding",
+    "doi": ""
+  },
+  {
+    "id": 5,
+    "category": "Oyun ve bulmaca",
+    "title": "Bilgisayara karşı XOX oyunu",
+    "description": "Oyuncunun hamlelerine karşı kazanma veya beraberlik sağlayacak en iyi hamleyi seçen bir XOX oyunu geliştir.",
+    "url": "https://cs50.harvard.edu/ai/projects/0/tictactoe/",
+    "organization": "Araştırma kaynağı",
+    "method": "Minimax",
+    "doi": ""
+  },
+  {
+    "id": 6,
+    "category": "Oyun ve bulmaca",
+    "title": "Mayın Tarlası otomatik alan açma",
+    "description": "Boş bir hücre açıldığında çevresindeki güvenli hücreleri otomatik açan bir Mayın Tarlası uygulaması geliştir.",
+    "url": "https://leetcode.com/problems/minesweeper/",
+    "organization": "Araştırma kaynağı",
+    "method": "Flood Fill",
+    "doi": ""
+  },
+  {
+    "id": 7,
+    "category": "Oyun ve bulmaca",
+    "title": "2048 oyunu hareket algoritması",
+    "description": "Oyuncunun seçtiği yönde sayıları kaydıran ve eşit komşu sayıları birleştiren bir oyun mekanizması oluştur.",
+    "url": "https://github.com/gabrielecirulli/2048",
+    "organization": "Araştırma kaynağı",
+    "method": "Matrix",
+    "doi": ""
+  },
+  {
+    "id": 8,
+    "category": "Oyun ve bulmaca",
+    "title": "Satranç atının en kısa hareket rotası",
+    "description": "Satranç atının başlangıç karesinden hedef kareye en az kaç hamlede ulaşacağını hesapla.",
+    "url": "https://www.hackerrank.com/challenges/knightl-on-chessboard/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "BFS",
+    "doi": ""
+  },
+  {
+    "id": 9,
+    "category": "Oyun ve bulmaca",
+    "title": "Kelime avı bulmacası çözme",
+    "description": "Harflerden oluşan bir tabloda komşu hücreleri kullanarak verilen kelimeyi bul.",
+    "url": "https://leetcode.com/problems/word-search/",
+    "organization": "Araştırma kaynağı",
+    "method": "Backtracking",
+    "doi": ""
+  },
+  {
+    "id": 10,
+    "category": "Oyun ve bulmaca",
+    "title": "Domino taşlarını uygun şekilde dizme",
+    "description": "Dikdörtgen bir tahtayı boşluk ve üst üste binme olmadan domino taşlarıyla kaplamanın yollarını araştır.",
+    "url": "https://en.wikipedia.org/wiki/Domino_tiling",
+    "organization": "Araştırma kaynağı",
+    "method": "Backtracking",
+    "doi": ""
+  },
+  {
+    "id": 11,
+    "category": "Günlük yaşam ve teknoloji",
+    "title": "Google Maps benzeri navigasyon sistemi",
+    "description": "Küçük bir şehir haritasında iki konum arasındaki en kısa mesafeli rotayı hesaplayan bir uygulama geliştir.",
+    "url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
+    "organization": "Araştırma kaynağı",
+    "method": "Dijkstra",
+    "doi": "https://doi.org/10.1007/BF01386390"
+  },
+  {
+    "id": 12,
+    "category": "Günlük yaşam ve teknoloji",
+    "title": "Google benzeri otomatik kelime tamamlama",
+    "description": "Kullanıcının yazdığı ilk harflere göre sözlükten uygun kelime önerileri getir.",
+    "url": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+    "organization": "Araştırma kaynağı",
+    "method": "Trie",
+    "doi": ""
+  },
+  {
+    "id": 13,
+    "category": "Günlük yaşam ve teknoloji",
+    "title": "Spotify benzeri şarkı önerme sistemi",
+    "description": "Şarkıların örnek tür ve tempo özelliklerini karşılaştırarak benzer şarkılar öner.",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.pairwise.cosine_similarity.html",
+    "organization": "Araştırma kaynağı",
+    "method": "Cosine Similarity",
+    "doi": ""
+  },
+  {
+    "id": 14,
+    "category": "Günlük yaşam ve teknoloji",
+    "title": "Netflix benzeri film önerme sistemi",
+    "description": "Kullanıcıların beğendiği film türlerine göre benzer filmleri öneren basit bir sistem geliştir.",
+    "url": "https://en.wikipedia.org/wiki/Jaccard_index",
+    "organization": "Araştırma kaynağı",
+    "method": "Jaccard Similarity",
+    "doi": ""
+  },
+  {
+    "id": 15,
+    "category": "Günlük yaşam ve teknoloji",
+    "title": "Instagram benzeri arkadaş önerme algoritması",
+    "description": "Ortak arkadaş sayısına göre henüz arkadaş olmayan kişileri birbirine öner.",
+    "url": "https://networkx.org/documentation/stable/reference/generated/networkx.classes.function.common_neighbors.html",
+    "organization": "Araştırma kaynağı",
+    "method": "Graph",
+    "doi": ""
+  },
+  {
+    "id": 16,
+    "category": "Günlük yaşam ve teknoloji",
+    "title": "WhatsApp benzeri mesaj gönderim sırası",
+    "description": "İnternet bağlantısı kesildiğinde mesajları sırada bekletip bağlantı geldiğinde gönderim sırasını simüle et.",
+    "url": "https://www.rabbitmq.com/tutorials/tutorial-one-python",
+    "organization": "Araştırma kaynağı",
+    "method": "Queue",
+    "doi": ""
+  },
+  {
+    "id": 17,
+    "category": "Günlük yaşam ve teknoloji",
+    "title": "YouTube benzeri popüler video sıralama",
+    "description": "Örnek izlenme veya beğeni sayılarına göre en popüler K videoyu listele.",
+    "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+    "organization": "Araştırma kaynağı",
+    "method": "Heap",
+    "doi": ""
+  },
+  {
+    "id": 18,
+    "category": "Günlük yaşam ve teknoloji",
+    "title": "Klavyede yanlış yazılan kelimeleri düzeltme",
+    "description": "Yanlış yazılan bir kelimeye sözlükteki en az düzenleme gerektiren kelimeleri öner.",
+    "url": "https://leetcode.com/problems/edit-distance/",
+    "organization": "Araştırma kaynağı",
+    "method": "Levenshtein Distance",
+    "doi": ""
+  },
+  {
+    "id": 19,
+    "category": "Günlük yaşam ve teknoloji",
+    "title": "E-ticaret sitelerinde benzer ürün önerme",
+    "description": "Ürünlerin kategori ve özellik benzerliğini hesaplayarak alternatif ürünler öner.",
+    "url": "https://developers.google.com/machine-learning/recommendation/content-based/basics",
+    "organization": "Araştırma kaynağı",
+    "method": "Similarity",
+    "doi": ""
+  },
+  {
+    "id": 20,
+    "category": "Günlük yaşam ve teknoloji",
+    "title": "İnternet tarayıcısında önbellek yönetimi",
+    "description": "Önbellek dolduğunda en uzun süredir kullanılmayan kaydı silen bir sistem geliştir.",
+    "url": "https://leetcode.com/problems/lru-cache/",
+    "organization": "Araştırma kaynağı",
+    "method": "LRU Cache",
+    "doi": ""
+  },
+  {
+    "id": 21,
+    "category": "Günlük yaşam ve teknoloji",
+    "title": "Basit spam mesaj tespit sistemi",
+    "description": "Örnek mesajlardaki şüpheli kelimeleri sayarak basit bir spam sınıflandırması yap.",
+    "url": "https://archive.ics.uci.edu/dataset/228/sms+spam+collection",
+    "organization": "Araştırma kaynağı",
+    "method": "HashMap, Keyword Matching",
+    "doi": ""
+  },
+  {
+    "id": 22,
+    "category": "Günlük yaşam ve teknoloji",
+    "title": "Dosya sıkıştırma algoritması",
+    "description": "Karakterlerin görülme sıklığına göre kısa kodlar üreterek bir metni sıkıştır ve geri aç.",
+    "url": "https://www.hackerrank.com/challenges/tree-huffman-decoding/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "Huffman Coding",
+    "doi": "https://doi.org/10.1109/JRPROC.1952.273898"
+  },
+  {
+    "id": 23,
+    "category": "Günlük yaşam ve teknoloji",
+    "title": "QR kod benzeri ikili matris oluşturma",
+    "description": "Kısa bir metni siyah ve beyaz hücrelerden oluşan eğitim amaçlı bir ikili matrise kodla.",
+    "url": "https://www.nayuki.io/page/qr-code-generator-library",
+    "organization": "Araştırma kaynağı",
+    "method": "Matrix",
+    "doi": ""
+  },
+  {
+    "id": 24,
+    "category": "Günlük yaşam ve teknoloji",
+    "title": "Görseldeki tekrar eden renkleri sıkıştırma",
+    "description": "Bir görüntünün art arda gelen aynı renkli piksellerini renk ve tekrar sayısıyla sakla.",
+    "url": "https://en.wikipedia.org/wiki/Run-length_encoding",
+    "organization": "Araştırma kaynağı",
+    "method": "Run-Length Encoding",
+    "doi": ""
+  },
+  {
+    "id": 25,
+    "category": "Günlük yaşam ve teknoloji",
+    "title": "İki belgenin benzerliğini hesaplama",
+    "description": "İki belgedeki ortak kelime gruplarını kullanarak benzerlik oranını hesapla.",
+    "url": "https://nlp.stanford.edu/IR-book/html/htmledition/near-duplicates-and-shingling-1.html",
+    "organization": "Araştırma kaynağı",
+    "method": "Jaccard Similarity",
+    "doi": ""
+  },
+  {
+    "id": 26,
+    "category": "Ulaşım ve robotik",
+    "title": "Robot süpürge için temizlik rotası oluşturma",
+    "description": "Engeller bulunan bir odada ulaşılabilir tüm alanları ziyaret eden bir robot rotası oluştur.",
+    "url": "https://en.wikipedia.org/wiki/Coverage_path_planning",
+    "organization": "Araştırma kaynağı",
+    "method": "Graph Traversal",
+    "doi": ""
+  },
+  {
+    "id": 27,
+    "category": "Ulaşım ve robotik",
+    "title": "Drone için engellerden kaçınan rota planlama",
+    "description": "İki boyutlu örnek haritada engellere çarpmadan hedefe ulaşan bir drone rotası hesapla.",
+    "url": "https://www.redblobgames.com/pathfinding/a-star/implementation.html",
+    "organization": "Araştırma kaynağı",
+    "method": "A*",
+    "doi": "https://doi.org/10.1109/TSSC.1968.300136"
+  },
+  {
+    "id": 28,
+    "category": "Ulaşım ve robotik",
+    "title": "Ambulans için en kısa hastane rotasını bulma",
+    "description": "Örnek yol ağı üzerinde ambulansın en yakın hastaneye ulaşacağı rotayı belirle.",
+    "url": "https://cp-algorithms.com/graph/dijkstra.html",
+    "organization": "Araştırma kaynağı",
+    "method": "Dijkstra",
+    "doi": "https://doi.org/10.1007/BF01386390"
+  },
+  {
+    "id": 29,
+    "category": "Ulaşım ve robotik",
+    "title": "Akıllı trafik ışığı simülasyonu",
+    "description": "Araç kuyruklarının uzunluğuna göre kavşaktaki yeşil ışık sırasını belirleyen bir simülasyon geliştir.",
+    "url": "https://sumo.dlr.de/docs/index.html",
+    "organization": "Araştırma kaynağı",
+    "method": "Priority Queue",
+    "doi": ""
+  },
+  {
+    "id": 30,
+    "category": "Ulaşım ve robotik",
+    "title": "Kargo şirketinde dağıtım rotası planlama",
+    "description": "Bir depodan başlayarak teslimat noktalarını en yakın noktayı seçme yöntemiyle ziyaret et.",
+    "url": "https://developers.google.com/optimization/routing/tsp",
+    "organization": "Araştırma kaynağı",
+    "method": "Nearest Neighbor",
+    "doi": ""
+  },
+  {
+    "id": 31,
+    "category": "Ulaşım ve robotik",
+    "title": "Metro hattında en az aktarmalı rota",
+    "description": "Metro hatları ve aktarma bağlantıları üzerinden en az aktarma gerektiren güzergâhı bul.",
+    "url": "https://leetcode.com/problems/bus-routes/",
+    "organization": "Araştırma kaynağı",
+    "method": "BFS",
+    "doi": ""
+  },
+  {
+    "id": 32,
+    "category": "Ulaşım ve robotik",
+    "title": "Asansör hareket optimizasyonu",
+    "description": "Kat çağrılarını hareket yönüne göre sıralayan bir asansör simülasyonu geliştir.",
+    "url": "https://en.wikipedia.org/wiki/Elevator_algorithm",
+    "organization": "Araştırma kaynağı",
+    "method": "SCAN",
+    "doi": ""
+  },
+  {
+    "id": 33,
+    "category": "Ulaşım ve robotik",
+    "title": "Deprem sonrası tahliye rotası oluşturma",
+    "description": "Kapalı yolları içeren örnek bir bina planında güvenli çıkışa ulaşan rotayı hesapla.",
+    "url": "https://leetcode.com/problems/shortest-path-in-binary-matrix/",
+    "organization": "Araştırma kaynağı",
+    "method": "Pathfinding",
+    "doi": ""
+  },
+  {
+    "id": 34,
+    "category": "Ulaşım ve robotik",
+    "title": "Akıllı otopark boş yer bulma sistemi",
+    "description": "Izgara biçimindeki otoparkta girişe en yakın ulaşılabilir boş park yerini bul.",
+    "url": "https://leetcode.com/problems/design-parking-system/",
+    "organization": "Araştırma kaynağı",
+    "method": "BFS",
+    "doi": ""
+  },
+  {
+    "id": 35,
+    "category": "Ulaşım ve robotik",
+    "title": "Elektrikli araç şarj istasyonu önerme",
+    "description": "Örnek yol ağı üzerinde aracın mevcut konumuna en düşük ulaşım maliyetli şarj istasyonunu öner.",
+    "url": "https://networkx.org/documentation/stable/reference/algorithms/shortest_paths.html",
+    "organization": "Araştırma kaynağı",
+    "method": "Graph",
+    "doi": ""
+  },
+  {
+    "id": 36,
+    "category": "Algoritmik problemler",
+    "title": "Yağmur suyu biriktirme problemi",
+    "description": "Farklı yükseklikteki sütunlar arasında birikebilecek toplam su miktarını hesapla.",
+    "url": "https://leetcode.com/problems/trapping-rain-water/",
+    "organization": "Araştırma kaynağı",
+    "method": "Two Pointers",
+    "doi": ""
+  },
+  {
+    "id": 37,
+    "category": "Algoritmik problemler",
+    "title": "Asteroit çarpışma simülasyonu",
+    "description": "Farklı yönlerde hareket eden asteroitlerin çarpışmalarından sonra hangilerinin kalacağını belirle.",
+    "url": "https://leetcode.com/problems/asteroid-collision/",
+    "organization": "Araştırma kaynağı",
+    "method": "Stack",
+    "doi": ""
+  },
+  {
+    "id": 38,
+    "category": "Algoritmik problemler",
+    "title": "Çürüyen portakallar problemi",
+    "description": "Bir ızgarada çürük portakalların komşularına yayılmasının kaç adım süreceğini hesapla.",
+    "url": "https://leetcode.com/problems/rotting-oranges/",
+    "organization": "Araştırma kaynağı",
+    "method": "BFS",
+    "doi": ""
+  },
+  {
+    "id": 39,
+    "category": "Algoritmik problemler",
+    "title": "Adaların sayısını bulma",
+    "description": "Kara ve su hücrelerinden oluşan bir haritada birbirinden bağımsız kara parçalarını say.",
+    "url": "https://leetcode.com/problems/number-of-islands/",
+    "organization": "Araştırma kaynağı",
+    "method": "Graph",
+    "doi": ""
+  },
+  {
+    "id": 40,
+    "category": "Algoritmik problemler",
+    "title": "Zıplayan karakterin hedefe ulaşması",
+    "description": "Her hücrede izin verilen sıçrama mesafesine göre karakterin son hücreye ulaşıp ulaşamayacağını belirle.",
+    "url": "https://leetcode.com/problems/jump-game/",
+    "organization": "Araştırma kaynağı",
+    "method": "Greedy",
+    "doi": ""
+  },
+  {
+    "id": 41,
+    "category": "Algoritmik problemler",
+    "title": "En uzun palindromik alt metni bulma",
+    "description": "Bir metnin içinde tersten de aynı okunan en uzun kesintisiz parçayı bul.",
+    "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+    "organization": "Araştırma kaynağı",
+    "method": "Expand Around Center",
+    "doi": ""
+  },
+  {
+    "id": 42,
+    "category": "Algoritmik problemler",
+    "title": "Birbirine dönüşebilen kelimeler",
+    "description": "Her adımda yalnızca bir harfi değiştirerek sözlükteki bir kelimeden diğerine en kısa dönüşüm zincirini bul.",
+    "url": "https://leetcode.com/problems/word-ladder/",
+    "organization": "Araştırma kaynağı",
+    "method": "BFS",
+    "doi": ""
+  },
+  {
+    "id": 43,
+    "category": "Algoritmik problemler",
+    "title": "Benzin istasyonları arasında yolculuk problemi",
+    "description": "Dairesel bir rota üzerinde yakıtı tükenmeden bütün istasyonları dolaşmayı sağlayan başlangıç noktasını bul.",
+    "url": "https://leetcode.com/problems/gas-station/",
+    "organization": "Araştırma kaynağı",
+    "method": "Greedy",
+    "doi": ""
+  },
+  {
+    "id": 44,
+    "category": "Algoritmik problemler",
+    "title": "Nehirde taşların üzerinden karşıya geçme",
+    "description": "Yalnızca izin verilen sıçrama uzunluklarıyla kurbağanın son taşa ulaşıp ulaşamayacağını belirle.",
+    "url": "https://leetcode.com/problems/frog-jump/",
+    "organization": "Araştırma kaynağı",
+    "method": "Dynamic Programming",
+    "doi": ""
+  },
+  {
+    "id": 45,
+    "category": "Algoritmik problemler",
+    "title": "Binalar arasında en büyük dikdörtgen alanı bulma",
+    "description": "Farklı yükseklikteki bitişik sütunların altında oluşturulabilecek en büyük dikdörtgeni hesapla.",
+    "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+    "organization": "Araştırma kaynağı",
+    "method": "Stack",
+    "doi": ""
+  },
+  {
+    "id": 46,
+    "category": "Algoritmik problemler",
+    "title": "İnsanların çemberde sırayla elenmesi",
+    "description": "Çemberdeki kişileri her K adımda bir eleyerek son kalan kişiyi belirle.",
+    "url": "https://leetcode.com/problems/find-the-winner-of-the-circular-game/",
+    "organization": "Araştırma kaynağı",
+    "method": "Josephus Problem",
+    "doi": ""
+  },
+  {
+    "id": 47,
+    "category": "Algoritmik problemler",
+    "title": "İki nehir kıyısında kesişmeyen köprü bağlantıları oluşturma",
+    "description": "İki kıyıdaki eşleşen noktalar arasında birbirini kesmeyen en fazla bağlantıyı oluştur.",
+    "url": "https://leetcode.com/problems/uncrossed-lines/",
+    "organization": "Araştırma kaynağı",
+    "method": "Dynamic Programming",
+    "doi": ""
+  },
+  {
+    "id": 48,
+    "category": "Algoritmik problemler",
+    "title": "Bir odada en fazla toplantı planlama",
+    "description": "Başlangıç ve bitiş saatleri verilen toplantılardan çakışmayan en büyük grubu seç.",
+    "url": "https://en.wikipedia.org/wiki/Activity_selection_problem",
+    "organization": "Araştırma kaynağı",
+    "method": "Interval Scheduling",
+    "doi": ""
+  },
+  {
+    "id": 49,
+    "category": "Algoritmik problemler",
+    "title": "Birbirine karışan zaman aralıklarını birleştirme",
+    "description": "Birbiriyle örtüşen zaman aralıklarını tek bir aralık altında birleştir.",
+    "url": "https://leetcode.com/problems/merge-intervals/",
+    "organization": "Araştırma kaynağı",
+    "method": "Merge Intervals",
+    "doi": ""
+  },
+  {
+    "id": 50,
+    "category": "Algoritmik problemler",
+    "title": "Sihirli kare oluşturma",
+    "description": "3×3 sayı tablosunu satır, sütun ve köşegen toplamları eşit olacak şekilde en az maliyetle düzenle.",
+    "url": "https://www.hackerrank.com/challenges/magic-square-forming/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "Matrix",
+    "doi": ""
+  },
+  {
+    "id": 51,
+    "category": "Yeni algoritmalar",
+    "title": "A* algoritması",
+    "description": "Engelli bir haritada hedefe kalan tahmini mesafeyi de kullanarak en düşük maliyetli yolu bul.",
+    "url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
+    "organization": "Araştırma kaynağı",
+    "method": "A*",
+    "doi": "https://doi.org/10.1109/TSSC.1968.300136"
+  },
+  {
+    "id": 52,
+    "category": "Yeni algoritmalar",
+    "title": "Bellman-Ford algoritması",
+    "description": "Negatif ağırlıklı kenarlar da içerebilen örnek bir grafta başlangıçtan diğer düğümlere en kısa yolları hesapla.",
+    "url": "https://cp-algorithms.com/graph/bellman_ford.html",
+    "organization": "Araştırma kaynağı",
+    "method": "Bellman-Ford",
+    "doi": "https://doi.org/10.1090/qam/102435"
+  },
+  {
+    "id": 53,
+    "category": "Yeni algoritmalar",
+    "title": "Floyd-Warshall algoritması",
+    "description": "Küçük bir ağırlıklı graftaki her düğüm çifti için en kısa mesafeyi hesapla.",
+    "url": "https://cp-algorithms.com/graph/all-pair-shortest-path-floyd-warshall.html",
+    "organization": "Araştırma kaynağı",
+    "method": "Floyd-Warshall",
+    "doi": "https://doi.org/10.1145/367766.368168"
+  },
+  {
+    "id": 54,
+    "category": "Yeni algoritmalar",
+    "title": "Huffman Coding",
+    "description": "Sık kullanılan karakterlere daha kısa ikili kodlar atayarak bir metni kodla ve çöz.",
+    "url": "https://algs4.cs.princeton.edu/55compression/",
+    "organization": "Araştırma kaynağı",
+    "method": "Huffman Coding",
+    "doi": "https://doi.org/10.1109/JRPROC.1952.273898"
+  },
+  {
+    "id": 55,
+    "category": "Yeni algoritmalar",
+    "title": "KMP algoritması",
+    "description": "Bir metin içinde aranan kelimeyi önceki karakter eşleşmelerini yeniden kullanarak bul.",
+    "url": "https://cp-algorithms.com/string/prefix-function.html",
+    "organization": "Araştırma kaynağı",
+    "method": "KMP",
+    "doi": "https://doi.org/10.1137/0206024"
+  },
+  {
+    "id": 56,
+    "category": "Yeni algoritmalar",
+    "title": "Rabin-Karp algoritması",
+    "description": "Kayan hash değerleriyle bir metindeki desen eşleşmelerini bul ve doğrula.",
+    "url": "https://cp-algorithms.com/string/rabin-karp.html",
+    "organization": "Araştırma kaynağı",
+    "method": "Rabin-Karp",
+    "doi": "https://doi.org/10.1147/rd.312.0249"
+  },
+  {
+    "id": 57,
+    "category": "Yeni algoritmalar",
+    "title": "Fisher-Yates Shuffle",
+    "description": "Bir iskambil destesini her sıralamanın eşit olasılıklı olacağı biçimde karıştır.",
+    "url": "https://en.wikipedia.org/wiki/Fisher%E2%80%93Yates_shuffle",
+    "organization": "Araştırma kaynağı",
+    "method": "Fisher-Yates",
+    "doi": ""
+  },
+  {
+    "id": 58,
+    "category": "Yeni algoritmalar",
+    "title": "Boyer-Moore Majority Voting",
+    "description": "Bir dizide elemanların yarısından fazlasını oluşturan bir değer varsa bunu sabit ek bellekle bul.",
+    "url": "https://leetcode.com/problems/majority-element/",
+    "organization": "Araştırma kaynağı",
+    "method": "Boyer-Moore",
+    "doi": ""
+  },
+  {
+    "id": 59,
+    "category": "Yeni algoritmalar",
+    "title": "Kadane algoritması",
+    "description": "Bir sayı dizisinde toplamı en büyük olan kesintisiz alt diziyi belirle.",
+    "url": "https://leetcode.com/problems/maximum-subarray/",
+    "organization": "Araştırma kaynağı",
+    "method": "Kadane",
+    "doi": ""
+  },
+  {
+    "id": 60,
+    "category": "Yeni algoritmalar",
+    "title": "Levenshtein Distance",
+    "description": "İki kelimeyi birbirine dönüştürmek için gereken en az ekleme, silme ve değiştirme işlemi sayısını hesapla.",
+    "url": "https://en.wikipedia.org/wiki/Levenshtein_distance",
+    "organization": "Araştırma kaynağı",
+    "method": "Levenshtein Distance",
+    "doi": ""
+  },
+  {
+    "id": 61,
+    "category": "Yeni algoritmalar",
+    "title": "Flood Fill algoritması",
+    "description": "Bir resimde seçilen piksele bağlı aynı renkli alanı yeni renkle boya.",
+    "url": "https://leetcode.com/problems/flood-fill/",
+    "organization": "Araştırma kaynağı",
+    "method": "Flood Fill",
+    "doi": ""
+  },
+  {
+    "id": 62,
+    "category": "Yeni algoritmalar",
+    "title": "Union-Find algoritması",
+    "description": "Bağlantılar eklendikçe elemanları gruplandır ve iki elemanın aynı grupta olup olmadığını sorgula.",
+    "url": "https://cp-algorithms.com/data_structures/disjoint_set_union.html",
+    "organization": "Araştırma kaynağı",
+    "method": "Union-Find",
+    "doi": "https://doi.org/10.1145/321879.321884"
+  },
+  {
+    "id": 63,
+    "category": "Yeni algoritmalar",
+    "title": "Reservoir Sampling",
+    "description": "Uzunluğu önceden bilinmeyen veri akışından eşit olasılıkla K örnek seç.",
+    "url": "https://en.wikipedia.org/wiki/Reservoir_sampling",
+    "organization": "Araştırma kaynağı",
+    "method": "Reservoir Sampling",
+    "doi": "https://doi.org/10.1145/3147.3165"
+  },
+  {
+    "id": 64,
+    "category": "Yeni algoritmalar",
+    "title": "Sieve of Eratosthenes",
+    "description": "Belirli bir üst sınıra kadar tüm asal sayıları katlarını eleyerek bul.",
+    "url": "https://cp-algorithms.com/algebra/sieve-of-eratosthenes.html",
+    "organization": "Araştırma kaynağı",
+    "method": "Sieve of Eratosthenes",
+    "doi": ""
+  },
+  {
+    "id": 65,
+    "category": "Yeni algoritmalar",
+    "title": "Bresenham algoritması",
+    "description": "İki koordinat arasındaki doğruyu piksel tabanlı bir ekranda tam sayı işlemleriyle çiz.",
+    "url": "https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm",
+    "organization": "Araştırma kaynağı",
+    "method": "Bresenham",
+    "doi": "https://doi.org/10.1147/sj.41.0025"
+  },
+  {
+    "id": 66,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "Tarayıcı geçmişinde ileri ve geri gezinme",
+    "description": "Ziyaret edilen sayfaları kaydederek kullanıcının önceki ve sonraki sayfalara geçmesini sağla.",
+    "url": "https://leetcode.com/problems/design-browser-history/",
+    "organization": "Araştırma kaynağı",
+    "method": "Stack / Linked List",
+    "doi": ""
+  },
+  {
+    "id": 67,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "Geri silme tuşu içeren iki metnin eşitliğini kontrol etme",
+    "description": "Geri silme işareti içeren iki metni işleyerek ortaya çıkan metinlerin aynı olup olmadığını belirle.",
+    "url": "https://leetcode.com/problems/backspace-string-compare/",
+    "organization": "Araştırma kaynağı",
+    "method": "Stack",
+    "doi": ""
+  },
+  {
+    "id": 68,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "Müzik çalma listesini ters çevirme",
+    "description": "Bağlı listeyle saklanan şarkıların sırasını bağlantıları değiştirerek tersine çevir.",
+    "url": "https://leetcode.com/problems/reverse-linked-list/",
+    "organization": "Araştırma kaynağı",
+    "method": "Linked List",
+    "doi": ""
+  },
+  {
+    "id": 69,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "İki sıralı randevu listesini birleştirme",
+    "description": "Saatlerine göre sıralanmış iki randevu listesini yeniden sıralama yapmadan tek listede birleştir.",
+    "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+    "organization": "Araştırma kaynağı",
+    "method": "Linked List",
+    "doi": ""
+  },
+  {
+    "id": 70,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "Bağlı listede döngü tespit etme",
+    "description": "Bir bağlı listede bağlantıların önceki bir düğüme geri dönüp dönmediğini tespit et.",
+    "url": "https://leetcode.com/problems/linked-list-cycle/",
+    "organization": "Araştırma kaynağı",
+    "method": "Floyd / Linked List",
+    "doi": ""
+  },
+  {
+    "id": 71,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "Tren vagon listesinin ortasını bulma",
+    "description": "Vagonları temsil eden bağlı listede uzunluğu önceden bilmeden ortadaki vagonu bul.",
+    "url": "https://leetcode.com/problems/middle-of-the-linked-list/",
+    "organization": "Araştırma kaynağı",
+    "method": "Two Pointers",
+    "doi": ""
+  },
+  {
+    "id": 72,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "Yolcu listesinden sondan N. kaydı silme",
+    "description": "Bağlı listedeki yolcu kayıtlarından sona göre verilen sıradaki kaydı sil.",
+    "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+    "organization": "Araştırma kaynağı",
+    "method": "Linked List",
+    "doi": ""
+  },
+  {
+    "id": 73,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "Bağlı listedeki tekrar eden kayıtları silme",
+    "description": "Sıralı bağlı listede aynı değeri taşıyan tekrarlı kayıtları kaldır.",
+    "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/",
+    "organization": "Araştırma kaynağı",
+    "method": "Linked List",
+    "doi": ""
+  },
+  {
+    "id": 74,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "Bağlı listedeki kayıtları ikişerli yer değiştirme",
+    "description": "Bağlı listedeki her iki komşu düğümün sırasını değiştir.",
+    "url": "https://leetcode.com/problems/swap-nodes-in-pairs/",
+    "organization": "Araştırma kaynağı",
+    "method": "Linked List",
+    "doi": ""
+  },
+  {
+    "id": 75,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "İki ayrı rakam listesini toplayan hesap makinesi",
+    "description": "Rakamları bağlı listelerde saklanan iki sayıyı basamak basamak topla.",
+    "url": "https://leetcode.com/problems/add-two-numbers/",
+    "organization": "Araştırma kaynağı",
+    "method": "Linked List",
+    "doi": ""
+  },
+  {
+    "id": 76,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "Bağlı listeyi k adım döndürme",
+    "description": "Bağlı listenin sonundaki K düğümü listenin başına taşı.",
+    "url": "https://leetcode.com/problems/rotate-list/",
+    "organization": "Araştırma kaynağı",
+    "method": "Linked List",
+    "doi": ""
+  },
+  {
+    "id": 77,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "İki bağlı listenin kesiştiği düğümü bulma",
+    "description": "İki bağlı listenin aynı düğümü paylaşmaya başladığı noktayı bul.",
+    "url": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+    "organization": "Araştırma kaynağı",
+    "method": "Two Pointers",
+    "doi": ""
+  },
+  {
+    "id": 78,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "Bağlı listenin palindrom kontrolü",
+    "description": "Bağlı listedeki değerlerin baştan ve sondan aynı sırayla okunup okunmadığını kontrol et.",
+    "url": "https://leetcode.com/problems/palindrome-linked-list/",
+    "organization": "Araştırma kaynağı",
+    "method": "Stack / Linked List",
+    "doi": ""
+  },
+  {
+    "id": 79,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "Kod editöründe dengeli parantez kontrolü",
+    "description": "Kod içerisindeki açılan ve kapanan parantezlerin doğru sırada eşleşip eşleşmediğini denetle.",
+    "url": "https://leetcode.com/problems/valid-parentheses/",
+    "organization": "Araştırma kaynağı",
+    "method": "Stack",
+    "doi": ""
+  },
+  {
+    "id": 80,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "Minimum değeri anlık gösteren yığın",
+    "description": "Ekleme ve çıkarma işlemlerinin yanında en küçük değeri sabit zamanda döndüren bir yığın geliştir.",
+    "url": "https://leetcode.com/problems/min-stack/",
+    "organization": "Araştırma kaynağı",
+    "method": "Min Stack",
+    "doi": ""
+  },
+  {
+    "id": 81,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "Dosya yolunu sadeleştirme",
+    "description": "Nokta ve çift nokta içeren dosya yollarını geçerli en sade biçime dönüştür.",
+    "url": "https://leetcode.com/problems/simplify-path/",
+    "organization": "Araştırma kaynağı",
+    "method": "Stack",
+    "doi": ""
+  },
+  {
+    "id": 82,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "Postfix hesap makinesi",
+    "description": "İşlem işaretlerinin sayılardan sonra geldiği matematiksel ifadeleri yığınla hesapla.",
+    "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+    "organization": "Araştırma kaynağı",
+    "method": "Stack",
+    "doi": ""
+  },
+  {
+    "id": 83,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "Tekrarlanan komşu karakterleri temizleme",
+    "description": "Yan yana gelen aynı karakter çiftlerini silerek kalan metni oluştur.",
+    "url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/",
+    "organization": "Araştırma kaynağı",
+    "method": "Stack",
+    "doi": ""
+  },
+  {
+    "id": 84,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "Sıcaklık verisinde bir sonraki sıcak günü bulma",
+    "description": "Her gün için daha yüksek sıcaklığın görüleceği ilk güne kadar kaç gün bekleneceğini hesapla.",
+    "url": "https://leetcode.com/problems/daily-temperatures/",
+    "organization": "Araştırma kaynağı",
+    "method": "Monotonic Stack",
+    "doi": ""
+  },
+  {
+    "id": 85,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "Alışverişte sonraki daha düşük fiyatı bulma",
+    "description": "Her ürün fiyatı için listede kendisinden sonra gelen ilk eşit veya daha düşük fiyatı bularak indirim hesapla.",
+    "url": "https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/",
+    "organization": "Araştırma kaynağı",
+    "method": "Stack",
+    "doi": ""
+  },
+  {
+    "id": 86,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "Son 3000 milisaniyedeki istekleri sayma",
+    "description": "Her yeni istek geldiğinde son 3000 milisaniye içinde kaç istek yapıldığını belirle.",
+    "url": "https://leetcode.com/problems/number-of-recent-calls/",
+    "organization": "Araştırma kaynağı",
+    "method": "Queue",
+    "doi": ""
+  },
+  {
+    "id": 87,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "Döngüsel yazıcı kuyruğu tasarlama",
+    "description": "Sabit kapasiteli bir yazıcı kuyruğunda boşalan alanları döngüsel olarak yeniden kullan.",
+    "url": "https://leetcode.com/problems/design-circular-queue/",
+    "organization": "Araştırma kaynağı",
+    "method": "Circular Queue",
+    "doi": ""
+  },
+  {
+    "id": 88,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "İki uçlu görev kuyruğu tasarlama",
+    "description": "Görevlerin hem baştan hem sondan eklenip çıkarılabildiği bir kuyruk geliştir.",
+    "url": "https://leetcode.com/problems/design-circular-deque/",
+    "organization": "Araştırma kaynağı",
+    "method": "Deque",
+    "doi": ""
+  },
+  {
+    "id": 89,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "Yemekhane sandviç dağıtım simülasyonu",
+    "description": "Öğrenci tercihleri ve sandviç sırasına göre kaç öğrencinin yemek alamayacağını hesapla.",
+    "url": "https://leetcode.com/problems/number-of-students-unable-to-eat-lunch/",
+    "organization": "Araştırma kaynağı",
+    "method": "Queue",
+    "doi": ""
+  },
+  {
+    "id": 90,
+    "category": "Veri yapıları ve uygulamalar",
+    "title": "Bilet kuyruğunda bekleme süresi hesaplama",
+    "description": "Her müşterinin istediği bilet sayısına göre belirli bir müşterinin işleminin ne zaman biteceğini hesapla.",
+    "url": "https://leetcode.com/problems/time-needed-to-buy-tickets/",
+    "organization": "Araştırma kaynağı",
+    "method": "Queue",
+    "doi": ""
+  },
+  {
+    "id": 91,
+    "category": "Öncelik ve planlama",
+    "title": "Akış halindeki sınav puanlarında K. en yüksek puanı bulma",
+    "description": "Yeni sınav puanları geldikçe K. en yüksek puanı güncel tut.",
+    "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+    "organization": "Araştırma kaynağı",
+    "method": "Min Heap",
+    "doi": ""
+  },
+  {
+    "id": 92,
+    "category": "Öncelik ve planlama",
+    "title": "En yakın K teslimat noktasını bulma",
+    "description": "Depoya göre verilen koordinatlardan en yakın K teslimat noktasını seç.",
+    "url": "https://leetcode.com/problems/k-closest-points-to-origin/",
+    "organization": "Araştırma kaynağı",
+    "method": "Heap",
+    "doi": ""
+  },
+  {
+    "id": 93,
+    "category": "Öncelik ve planlama",
+    "title": "Taş kırma oyunu simülasyonu",
+    "description": "En ağır iki taşı tekrar tekrar çarpıştırarak kalan son taşın ağırlığını hesapla.",
+    "url": "https://leetcode.com/problems/last-stone-weight/",
+    "organization": "Araştırma kaynağı",
+    "method": "Max Heap",
+    "doi": ""
+  },
+  {
+    "id": 94,
+    "category": "Öncelik ve planlama",
+    "title": "Asker sayısına göre en zayıf K satırı belirleme",
+    "description": "Asker ve sivil değerlerinden oluşan matriste en az askere sahip K satırı bul.",
+    "url": "https://leetcode.com/problems/the-k-weakest-rows-in-a-matrix/",
+    "organization": "Araştırma kaynağı",
+    "method": "Heap",
+    "doi": ""
+  },
+  {
+    "id": 95,
+    "category": "Öncelik ve planlama",
+    "title": "En az maliyetle çubukları birleştirme (halat problemi)",
+    "description": "Her birleştirmenin maliyeti iki uzunluğun toplamı olduğunda tüm çubukları en düşük maliyetle birleştir.",
+    "url": "https://www.geeksforgeeks.org/dsa/connect-n-ropes-minimum-cost/",
+    "organization": "Araştırma kaynağı",
+    "method": "Min Heap",
+    "doi": ""
+  },
+  {
+    "id": 96,
+    "category": "Öncelik ve planlama",
+    "title": "İşlemcide aynı görevler arasında bekleme planlama",
+    "description": "Aynı tür görevler arasında zorunlu bekleme süresi varken tüm görevleri en kısa sürede tamamla.",
+    "url": "https://leetcode.com/problems/task-scheduler/",
+    "organization": "Araştırma kaynağı",
+    "method": "Greedy / Heap",
+    "doi": ""
+  },
+  {
+    "id": 97,
+    "category": "Öncelik ve planlama",
+    "title": "En ucuz ürün çiftlerini bulma",
+    "description": "İki fiyat listesinden toplam fiyatı en düşük K ürün çiftini belirle.",
+    "url": "https://leetcode.com/problems/find-k-pairs-with-smallest-sums/",
+    "organization": "Araştırma kaynağı",
+    "method": "Min Heap",
+    "doi": ""
+  },
+  {
+    "id": 98,
+    "category": "Öncelik ve planlama",
+    "title": "Yeniden düzenlenen metinde komşu karakterleri ayırma",
+    "description": "Bir metindeki karakterleri aynı harfler yan yana gelmeyecek biçimde yeniden sırala.",
+    "url": "https://leetcode.com/problems/reorganize-string/",
+    "organization": "Araştırma kaynağı",
+    "method": "Heap / Greedy",
+    "doi": ""
+  },
+  {
+    "id": 99,
+    "category": "Öncelik ve planlama",
+    "title": "Kısıtlı bütçeyle en çok dondurmayı satın alma",
+    "description": "Verilen bütçeyle satın alınabilecek en fazla dondurma sayısını hesapla.",
+    "url": "https://leetcode.com/problems/maximum-ice-cream-bars/",
+    "organization": "Araştırma kaynağı",
+    "method": "Greedy",
+    "doi": ""
+  },
+  {
+    "id": 100,
+    "category": "Öncelik ve planlama",
+    "title": "Birden çok koltuğu sırayla ayırma",
+    "description": "En küçük numaralı boş koltuğu ayıran ve iptal edilen koltuğu yeniden kullanılabilir yapan bir sistem geliştir.",
+    "url": "https://leetcode.com/problems/seat-reservation-manager/",
+    "organization": "Araştırma kaynağı",
+    "method": "Min Heap",
+    "doi": ""
+  },
+  {
+    "id": 101,
+    "category": "Öncelik ve planlama",
+    "title": "Toplantı salonu çakışmasını önlemek için aralık silme",
+    "description": "Çakışan toplantı aralıklarından en az sayıda toplantıyı kaldırarak geçerli bir program oluştur.",
+    "url": "https://leetcode.com/problems/non-overlapping-intervals/",
+    "organization": "Araştırma kaynağı",
+    "method": "Greedy",
+    "doi": ""
+  },
+  {
+    "id": 102,
+    "category": "Öncelik ve planlama",
+    "title": "En az okla balonları patlatma",
+    "description": "Bir sayı doğrusu üzerindeki balon aralıklarının tamamına isabet eden en az sayıda atışı belirle.",
+    "url": "https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/",
+    "organization": "Araştırma kaynağı",
+    "method": "Greedy",
+    "doi": ""
+  },
+  {
+    "id": 103,
+    "category": "Öncelik ve planlama",
+    "title": "Çiçek bahçesine yeni çiçek yerleştirme",
+    "description": "Mevcut çiçeklere bitişik olmayacak şekilde istenen sayıda yeni çiçeğin ekilip ekilemeyeceğini kontrol et.",
+    "url": "https://leetcode.com/problems/can-place-flowers/",
+    "organization": "Araştırma kaynağı",
+    "method": "Greedy",
+    "doi": ""
+  },
+  {
+    "id": 104,
+    "category": "Öncelik ve planlama",
+    "title": "Çocuklara boyutlarına uygun kurabiye dağıtma",
+    "description": "Her çocuğun istediği minimum kurabiye boyutuna göre mevcut kurabiyeleri en fazla çocuğu memnun edecek biçimde dağıt.",
+    "url": "https://leetcode.com/problems/assign-cookies/",
+    "organization": "Araştırma kaynağı",
+    "method": "Greedy",
+    "doi": ""
+  },
+  {
+    "id": 105,
+    "category": "Öncelik ve planlama",
+    "title": "Limonata satışında para üstü yönetimi",
+    "description": "Müşteriler sırayla ödeme yaptığında her birine doğru para üstü verilip verilemeyeceğini belirle.",
+    "url": "https://leetcode.com/problems/lemonade-change/",
+    "organization": "Araştırma kaynağı",
+    "method": "Greedy",
+    "doi": ""
+  },
+  {
+    "id": 106,
+    "category": "Öncelik ve planlama",
+    "title": "Tek bir hisse alım satımında maksimum kâr",
+    "description": "Geçmiş fiyatlar üzerinden bir alış ve bir satış işlemiyle elde edilebilecek en yüksek kârı hesapla.",
+    "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+    "organization": "Araştırma kaynağı",
+    "method": "Greedy",
+    "doi": ""
+  },
+  {
+    "id": 107,
+    "category": "Öncelik ve planlama",
+    "title": "Birden fazla hisse alım satımında maksimum kâr",
+    "description": "Birden fazla alış ve satışa izin verildiğinde geçmiş fiyatlardan elde edilebilecek toplam en yüksek kârı hesapla.",
+    "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/",
+    "organization": "Araştırma kaynağı",
+    "method": "Greedy",
+    "doi": ""
+  },
+  {
+    "id": 108,
+    "category": "Öncelik ve planlama",
+    "title": "Can kurtarma botlarına yolcu yerleştirme",
+    "description": "Her botun ağırlık ve kişi sınırına uyarak tüm yolcular için gereken en az bot sayısını bul.",
+    "url": "https://leetcode.com/problems/boats-to-save-people/",
+    "organization": "Araştırma kaynağı",
+    "method": "Greedy / Two Pointers",
+    "doi": ""
+  },
+  {
+    "id": 109,
+    "category": "Öncelik ve planlama",
+    "title": "Kamyona en fazla ürün birimi yükleme",
+    "description": "Kapasitesi sınırlı bir kamyona en fazla ürün birimi taşıyacak kutuları seç.",
+    "url": "https://leetcode.com/problems/maximum-units-on-a-truck/",
+    "organization": "Araştırma kaynağı",
+    "method": "Greedy",
+    "doi": ""
+  },
+  {
+    "id": 110,
+    "category": "Öncelik ve planlama",
+    "title": "Bir metni bağımsız karakter gruplarına ayırma",
+    "description": "Her harf yalnızca bir grupta kalacak biçimde metni mümkün olduğunca çok parçaya böl.",
+    "url": "https://leetcode.com/problems/partition-labels/",
+    "organization": "Araştırma kaynağı",
+    "method": "Greedy",
+    "doi": ""
+  },
+  {
+    "id": 111,
+    "category": "Öncelik ve planlama",
+    "title": "Kutulardaki topları her hedef kutuya taşıma maliyetini hesaplama",
+    "description": "Her kutu için diğer kutulardaki tüm topları oraya taşımak üzere gereken toplam komşu geçiş sayısını hesapla.",
+    "url": "https://leetcode.com/problems/minimum-number-of-operations-to-move-all-balls-to-each-box/",
+    "organization": "Araştırma kaynağı",
+    "method": "Prefix Sum",
+    "doi": ""
+  },
+  {
+    "id": 112,
+    "category": "Öncelik ve planlama",
+    "title": "Takvimde yeni randevu aralığı ekleme",
+    "description": "Sıralı ve çakışmayan takvim aralıklarına yeni bir randevuyu ekle ve örtüşmeleri birleştir.",
+    "url": "https://leetcode.com/problems/insert-interval/",
+    "organization": "Araştırma kaynağı",
+    "method": "Intervals",
+    "doi": ""
+  },
+  {
+    "id": 113,
+    "category": "Öncelik ve planlama",
+    "title": "İki kişinin ortak müsait zaman aralıklarını bulma",
+    "description": "İki kişinin uygun olduğu saat aralıklarının kesişimlerini listele.",
+    "url": "https://leetcode.com/problems/interval-list-intersections/",
+    "organization": "Araştırma kaynağı",
+    "method": "Two Pointers",
+    "doi": ""
+  },
+  {
+    "id": 114,
+    "category": "Öncelik ve planlama",
+    "title": "Uçuş yolcularını iki şehre minimum maliyetle gönderme",
+    "description": "Yolcuları eşit sayıda iki şehre dağıtırken toplam uçuş ücretini en aza indir.",
+    "url": "https://leetcode.com/problems/two-city-scheduling/",
+    "organization": "Araştırma kaynağı",
+    "method": "Greedy",
+    "doi": ""
+  },
+  {
+    "id": 115,
+    "category": "Öncelik ve planlama",
+    "title": "En fazla bir rakam takasıyla en büyük sayıyı oluşturma",
+    "description": "Bir sayının en fazla iki rakamının yerini bir kez değiştirerek oluşturulabilecek en büyük değeri bul.",
+    "url": "https://leetcode.com/problems/maximum-swap/",
+    "organization": "Araştırma kaynağı",
+    "method": "Greedy",
+    "doi": ""
+  },
+  {
+    "id": 116,
+    "category": "Harita, graf ve matris",
+    "title": "Haritada en büyük adanın alanını hesaplama",
+    "description": "Kara ve su hücrelerinden oluşan haritadaki en büyük bağlantılı kara alanının büyüklüğünü hesapla.",
+    "url": "https://leetcode.com/problems/max-area-of-island/",
+    "organization": "Araştırma kaynağı",
+    "method": "DFS / BFS",
+    "doi": ""
+  },
+  {
+    "id": 117,
+    "category": "Harita, graf ve matris",
+    "title": "Bir adanın kıyı uzunluğunu hesaplama",
+    "description": "Izgaradaki kara hücrelerinin suya veya harita dışına bakan kenarlarını say.",
+    "url": "https://leetcode.com/problems/island-perimeter/",
+    "organization": "Araştırma kaynağı",
+    "method": "Matrix",
+    "doi": ""
+  },
+  {
+    "id": 118,
+    "category": "Harita, graf ve matris",
+    "title": "Şehirlerde bağımsız ulaşım bölgelerini belirleme",
+    "description": "Birbirine yollarla bağlı şehirlerin kaç bağımsız grup oluşturduğunu belirle.",
+    "url": "https://leetcode.com/problems/number-of-provinces/",
+    "organization": "Araştırma kaynağı",
+    "method": "Union-Find",
+    "doi": ""
+  },
+  {
+    "id": 119,
+    "category": "Harita, graf ve matris",
+    "title": "Sosyal ağda bağlantı olup olmadığını kontrol etme",
+    "description": "İki kullanıcı arasında doğrudan veya dolaylı arkadaşlık bağlantısı bulunup bulunmadığını kontrol et.",
+    "url": "https://leetcode.com/problems/find-if-path-exists-in-graph/",
+    "organization": "Araştırma kaynağı",
+    "method": "Graph / BFS",
+    "doi": ""
+  },
+  {
+    "id": 120,
+    "category": "Harita, graf ve matris",
+    "title": "Bilgisayar ağına sinyalin ulaşma süresini hesaplama",
+    "description": "Ağırlıklı ağda bir bilgisayardan yayılan sinyalin tüm bilgisayarlara ulaşma süresini hesapla.",
+    "url": "https://leetcode.com/problems/network-delay-time/",
+    "organization": "Araştırma kaynağı",
+    "method": "Dijkstra",
+    "doi": ""
+  },
+  {
+    "id": 121,
+    "category": "Harita, graf ve matris",
+    "title": "Su akışının iki okyanusa ulaşabileceği hücreleri bulma",
+    "description": "Yükseklik matrisi üzerinde suyun her iki okyanusa da akabileceği hücreleri bul.",
+    "url": "https://leetcode.com/problems/pacific-atlantic-water-flow/",
+    "organization": "Araştırma kaynağı",
+    "method": "DFS / BFS",
+    "doi": ""
+  },
+  {
+    "id": 122,
+    "category": "Harita, graf ve matris",
+    "title": "Kilitli odaların tamamına erişebilme kontrolü",
+    "description": "Her odadaki anahtarları kullanarak başlangıç odasından bütün odalara erişilip erişilemeyeceğini belirle.",
+    "url": "https://leetcode.com/problems/keys-and-rooms/",
+    "organization": "Araştırma kaynağı",
+    "method": "DFS",
+    "doi": ""
+  },
+  {
+    "id": 123,
+    "category": "Harita, graf ve matris",
+    "title": "Üniversite derslerinin ön koşullarına uygun kayıt sırası",
+    "description": "Ön koşul ilişkilerine göre alınabilecek geçerli bir ders sırası oluştur.",
+    "url": "https://leetcode.com/problems/course-schedule-ii/",
+    "organization": "Araştırma kaynağı",
+    "method": "Topological Sort",
+    "doi": ""
+  },
+  {
+    "id": 124,
+    "category": "Harita, graf ve matris",
+    "title": "Engelli labirentte en yakın çıkışı bulma",
+    "description": "Duvarlar içeren bir labirentte başlangıçtan en yakın geçerli çıkışa ulaşan yolu bul.",
+    "url": "https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/",
+    "organization": "Araştırma kaynağı",
+    "method": "BFS",
+    "doi": ""
+  },
+  {
+    "id": 125,
+    "category": "Harita, graf ve matris",
+    "title": "Dört haneli sanal kilidi en az hamlede açma",
+    "description": "Yasaklı kombinasyonlardan kaçınarak dört haneli bir kilidi hedef kombinasyona en az adımda getir.",
+    "url": "https://leetcode.com/problems/open-the-lock/",
+    "organization": "Araştırma kaynağı",
+    "method": "BFS",
+    "doi": ""
+  },
+  {
+    "id": 126,
+    "category": "Harita, graf ve matris",
+    "title": "Gen dizisi dönüşümünde en az değişikliği bulma",
+    "description": "İzin verilen gen dizilerini kullanarak başlangıç dizisinden hedefe en az tek karakter değişikliğiyle ulaş.",
+    "url": "https://leetcode.com/problems/minimum-genetic-mutation/",
+    "organization": "Araştırma kaynağı",
+    "method": "BFS",
+    "doi": ""
+  },
+  {
+    "id": 127,
+    "category": "Harita, graf ve matris",
+    "title": "Yol ağında hedef şehre ulaşmak için yönleri düzeltme",
+    "description": "Yolların yönlerini en az sayıda değiştirerek tüm şehirlerin hedef şehre ulaşmasını sağla.",
+    "url": "https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero/",
+    "organization": "Araştırma kaynağı",
+    "method": "DFS / Graph",
+    "doi": ""
+  },
+  {
+    "id": 128,
+    "category": "Harita, graf ve matris",
+    "title": "Ağaç biçimindeki ağda gereksiz bağlantıyı bulma",
+    "description": "Ağaç biçimindeki bir ağa eklenen ve döngü oluşturan fazladan kenarı bul.",
+    "url": "https://leetcode.com/problems/redundant-connection/",
+    "organization": "Araştırma kaynağı",
+    "method": "Union-Find",
+    "doi": ""
+  },
+  {
+    "id": 129,
+    "category": "Harita, graf ve matris",
+    "title": "İki takıma çakışmasız oyuncu dağıtımı",
+    "description": "Birbirleriyle aynı takımda olmak istemeyen oyuncuları iki uygun gruba ayırmanın mümkün olup olmadığını belirle.",
+    "url": "https://leetcode.com/problems/is-graph-bipartite/",
+    "organization": "Araştırma kaynağı",
+    "method": "Bipartite Graph",
+    "doi": ""
+  },
+  {
+    "id": 130,
+    "category": "Harita, graf ve matris",
+    "title": "Şehir haritasında en yakın sıfır noktasına mesafe",
+    "description": "Her matris hücresi için en yakın sıfır değerli hücreye olan uzaklığı hesapla.",
+    "url": "https://leetcode.com/problems/01-matrix/",
+    "organization": "Araştırma kaynağı",
+    "method": "Multi-source BFS",
+    "doi": ""
+  },
+  {
+    "id": 131,
+    "category": "Harita, graf ve matris",
+    "title": "Bir haritayı 90 derece döndürme",
+    "description": "Kare bir matrisi saat yönünde 90 derece döndürerek yeni haritayı oluştur.",
+    "url": "https://leetcode.com/problems/rotate-image/",
+    "organization": "Araştırma kaynağı",
+    "method": "Matrix",
+    "doi": ""
+  },
+  {
+    "id": 132,
+    "category": "Harita, graf ve matris",
+    "title": "Bir depoda boş satır ve sütunları işaretleme",
+    "description": "Bir matriste sıfır bulunan her hücrenin bütün satırını ve sütununu sıfırla.",
+    "url": "https://leetcode.com/problems/set-matrix-zeroes/",
+    "organization": "Araştırma kaynağı",
+    "method": "Matrix",
+    "doi": ""
+  },
+  {
+    "id": 133,
+    "category": "Harita, graf ve matris",
+    "title": "Depo raflarını spiral sırada ziyaret etme",
+    "description": "Dikdörtgen bir raf tablosundaki hücreleri dıştan içe spiral sırayla listele.",
+    "url": "https://leetcode.com/problems/spiral-matrix/",
+    "organization": "Araştırma kaynağı",
+    "method": "Matrix",
+    "doi": ""
+  },
+  {
+    "id": 134,
+    "category": "Harita, graf ve matris",
+    "title": "Çapraz yönde piksel tarama",
+    "description": "Bir piksel matrisini köşegenler boyunca dönüşümlü yönlerde dolaş.",
+    "url": "https://leetcode.com/problems/diagonal-traverse/",
+    "organization": "Araştırma kaynağı",
+    "method": "Matrix",
+    "doi": ""
+  },
+  {
+    "id": 135,
+    "category": "Harita, graf ve matris",
+    "title": "Dama tahtası biçiminde satır ve sütun geçerliliği kontrolü",
+    "description": "İkili bir matrisi satır ve sütun takaslarıyla dama tahtasına dönüştürmenin mümkün olup olmadığını araştır.",
+    "url": "https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers/",
+    "organization": "Araştırma kaynağı",
+    "method": "Matrix / Set",
+    "doi": ""
+  },
+  {
+    "id": 136,
+    "category": "Harita, graf ve matris",
+    "title": "Bir resmin satır ve sütunlarını yer değiştirme",
+    "description": "Bir görüntü matrisinde satır ve sütunları değiştirerek transpozunu oluştur.",
+    "url": "https://leetcode.com/problems/transpose-matrix/",
+    "organization": "Araştırma kaynağı",
+    "method": "Matrix",
+    "doi": ""
+  },
+  {
+    "id": 137,
+    "category": "Harita, graf ve matris",
+    "title": "Bir resimde yatay yansıtma ve renk tersleme",
+    "description": "İkili görüntüyü yatay olarak yansıt ve her pikselin sıfır veya bir değerini tersine çevir.",
+    "url": "https://leetcode.com/problems/flipping-an-image/",
+    "organization": "Araştırma kaynağı",
+    "method": "Matrix",
+    "doi": ""
+  },
+  {
+    "id": 138,
+    "category": "Harita, graf ve matris",
+    "title": "Dijital görüntüde basit yumuşatma filtresi",
+    "description": "Her pikseli komşularının ortalamasına göre güncelleyerek basit görüntü yumuşatma uygula.",
+    "url": "https://leetcode.com/problems/image-smoother/",
+    "organization": "Araştırma kaynağı",
+    "method": "Matrix",
+    "doi": ""
+  },
+  {
+    "id": 139,
+    "category": "Harita, graf ve matris",
+    "title": "Bir matriste satırın en küçüğü sütunun en büyüğü olan elemanı bulma",
+    "description": "Kendi satırında en küçük ve kendi sütununda en büyük olan matris elemanlarını bul.",
+    "url": "https://leetcode.com/problems/lucky-numbers-in-a-matrix/",
+    "organization": "Araştırma kaynağı",
+    "method": "Matrix",
+    "doi": ""
+  },
+  {
+    "id": 140,
+    "category": "Harita, graf ve matris",
+    "title": "İkili ağaçta iki düğüm arasındaki en uzun yol",
+    "description": "İkili ağaçta herhangi iki düğüm arasındaki en uzun yolun kenar sayısını hesapla.",
+    "url": "https://leetcode.com/problems/diameter-of-binary-tree/",
+    "organization": "Araştırma kaynağı",
+    "method": "DFS / Tree",
+    "doi": ""
+  },
+  {
+    "id": 141,
+    "category": "Metin ve bilgi işleme",
+    "title": "İki kelimenin anagram olup olmadığını belirleme",
+    "description": "İki kelimenin aynı harfleri aynı sayıda içerip içermediğini kontrol et.",
+    "url": "https://leetcode.com/problems/valid-anagram/",
+    "organization": "Araştırma kaynağı",
+    "method": "HashMap",
+    "doi": ""
+  },
+  {
+    "id": 142,
+    "category": "Metin ve bilgi işleme",
+    "title": "Anagram kelimeleri otomatik gruplama",
+    "description": "Aynı harflerden oluşan kelimeleri tek grup altında topla.",
+    "url": "https://leetcode.com/problems/group-anagrams/",
+    "organization": "Araştırma kaynağı",
+    "method": "HashMap",
+    "doi": ""
+  },
+  {
+    "id": 143,
+    "category": "Metin ve bilgi işleme",
+    "title": "Kelime kalıbına uygun cümleleri tespit etme",
+    "description": "Bir cümledeki kelimelerin verilen karakter kalıbıyla bire bir eşleşip eşleşmediğini belirle.",
+    "url": "https://leetcode.com/problems/word-pattern/",
+    "organization": "Araştırma kaynağı",
+    "method": "HashMap",
+    "doi": ""
+  },
+  {
+    "id": 144,
+    "category": "Metin ve bilgi işleme",
+    "title": "İki metin arasında karakter eşleme kontrolü",
+    "description": "İki metindeki karakterler arasında tutarlı ve bire bir eşleme kurulup kurulamayacağını kontrol et.",
+    "url": "https://leetcode.com/problems/isomorphic-strings/",
+    "organization": "Araştırma kaynağı",
+    "method": "HashMap",
+    "doi": ""
+  },
+  {
+    "id": 145,
+    "category": "Metin ve bilgi işleme",
+    "title": "Metindeki ilk benzersiz karakteri bulma",
+    "description": "Bir metinde yalnızca bir kez görünen ilk karakterin konumunu bul.",
+    "url": "https://leetcode.com/problems/first-unique-character-in-a-string/",
+    "organization": "Araştırma kaynağı",
+    "method": "HashMap",
+    "doi": ""
+  },
+  {
+    "id": 146,
+    "category": "Metin ve bilgi işleme",
+    "title": "Harf havuzundan mesaj oluşturulabilir mi?",
+    "description": "Verilen harfleri en fazla mevcut sayıları kadar kullanarak hedef mesajın oluşturulup oluşturulamayacağını belirle.",
+    "url": "https://leetcode.com/problems/ransom-note/",
+    "organization": "Araştırma kaynağı",
+    "method": "Counting",
+    "doi": ""
+  },
+  {
+    "id": 147,
+    "category": "Metin ve bilgi işleme",
+    "title": "Bir metindeki en sık K kelimeyi bulma",
+    "description": "Bir metindeki kelimeleri sayarak en sık kullanılan K kelimeyi listele.",
+    "url": "https://leetcode.com/problems/top-k-frequent-words/",
+    "organization": "Araştırma kaynağı",
+    "method": "Heap / HashMap",
+    "doi": ""
+  },
+  {
+    "id": 148,
+    "category": "Metin ve bilgi işleme",
+    "title": "Tekrarsız en uzun karakter dizisini bulma",
+    "description": "Hiçbir karakterin tekrarlanmadığı en uzun kesintisiz metin parçasını bul.",
+    "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+    "organization": "Araştırma kaynağı",
+    "method": "Sliding Window",
+    "doi": ""
+  },
+  {
+    "id": 149,
+    "category": "Metin ve bilgi işleme",
+    "title": "Bir metinde anagram desenlerinin konumunu bulma",
+    "description": "Bir metinde verilen kelimenin harfleriyle oluşturulmuş bütün anagramların başlangıç konumlarını bul.",
+    "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
+    "organization": "Araştırma kaynağı",
+    "method": "Sliding Window",
+    "doi": ""
+  },
+  {
+    "id": 150,
+    "category": "Metin ve bilgi işleme",
+    "title": "İki kelimeden biri diğerinin permütasyonunu içeriyor mu?",
+    "description": "Bir metnin içinde diğer kelimenin herhangi bir harf sıralamasının bulunup bulunmadığını kontrol et.",
+    "url": "https://leetcode.com/problems/permutation-in-string/",
+    "organization": "Araştırma kaynağı",
+    "method": "Sliding Window",
+    "doi": ""
+  },
+  {
+    "id": 151,
+    "category": "Metin ve bilgi işleme",
+    "title": "Bir metinde en uzun ortak başlangıcı bulma",
+    "description": "Bir kelime listesindeki tüm kelimelerin paylaştığı en uzun başlangıç bölümünü bul.",
+    "url": "https://leetcode.com/problems/longest-common-prefix/",
+    "organization": "Araştırma kaynağı",
+    "method": "String",
+    "doi": ""
+  },
+  {
+    "id": 152,
+    "category": "Metin ve bilgi işleme",
+    "title": "Bir cümledeki kelimelerin sırasını ters çevirme",
+    "description": "Bir cümledeki kelimelerin sırasını tersine çevirirken kelimelerin içeriğini koru.",
+    "url": "https://leetcode.com/problems/reverse-words-in-a-string/",
+    "organization": "Araştırma kaynağı",
+    "method": "String",
+    "doi": ""
+  },
+  {
+    "id": 153,
+    "category": "Metin ve bilgi işleme",
+    "title": "Metindeki yalnızca harfleri tersine çevirme",
+    "description": "Noktalama ve diğer karakterlerin konumlarını değiştirmeden yalnızca harflerin sırasını tersine çevir.",
+    "url": "https://leetcode.com/problems/reverse-only-letters/",
+    "organization": "Araştırma kaynağı",
+    "method": "Two Pointers",
+    "doi": ""
+  },
+  {
+    "id": 154,
+    "category": "Metin ve bilgi işleme",
+    "title": "Romen rakamlarını sayıya dönüştürme",
+    "description": "Romen rakamlarıyla yazılmış geçerli bir ifadeyi onluk sayı sistemine dönüştür.",
+    "url": "https://leetcode.com/problems/roman-to-integer/",
+    "organization": "Araştırma kaynağı",
+    "method": "HashMap",
+    "doi": ""
+  },
+  {
+    "id": 155,
+    "category": "Metin ve bilgi işleme",
+    "title": "Tam sayıları Romen rakamına dönüştürme",
+    "description": "Verilen pozitif tam sayıyı Romen rakamlarının kurallarına göre yaz.",
+    "url": "https://leetcode.com/problems/integer-to-roman/",
+    "organization": "Araştırma kaynağı",
+    "method": "Greedy",
+    "doi": ""
+  },
+  {
+    "id": 156,
+    "category": "Metin ve bilgi işleme",
+    "title": "İki uzun sayıyı metin olarak toplama",
+    "description": "Sayısal türe dönüştürmeden metin olarak verilen iki büyük tam sayıyı basamak basamak topla.",
+    "url": "https://leetcode.com/problems/add-strings/",
+    "organization": "Araştırma kaynağı",
+    "method": "String",
+    "doi": ""
+  },
+  {
+    "id": 157,
+    "category": "Metin ve bilgi işleme",
+    "title": "İki ikili sayıyı metin olarak toplama",
+    "description": "İkili sayı sisteminde metin olarak verilen iki sayıyı elde işlemlerini kullanarak topla.",
+    "url": "https://leetcode.com/problems/add-binary/",
+    "organization": "Araştırma kaynağı",
+    "method": "String",
+    "doi": ""
+  },
+  {
+    "id": 158,
+    "category": "Metin ve bilgi işleme",
+    "title": "Metindeki tekrarlanan DNA parçalarını bulma",
+    "description": "Bir DNA metninde birden fazla görünen 10 karakter uzunluğundaki parçaları tespit et.",
+    "url": "https://leetcode.com/problems/repeated-dna-sequences/",
+    "organization": "Araştırma kaynağı",
+    "method": "HashSet / Sliding Window",
+    "doi": ""
+  },
+  {
+    "id": 159,
+    "category": "Metin ve bilgi işleme",
+    "title": "Bir metni sözlükteki kelimelere ayırma",
+    "description": "Boşluksuz bir metnin verilen sözlükteki kelimelere ayrılıp ayrılamayacağını kontrol et.",
+    "url": "https://leetcode.com/problems/word-break/",
+    "organization": "Araştırma kaynağı",
+    "method": "Dynamic Programming",
+    "doi": ""
+  },
+  {
+    "id": 160,
+    "category": "Metin ve bilgi işleme",
+    "title": "Telefon tuşlarıyla olası kelimeler üretme",
+    "description": "Telefon tuşlarına karşılık gelen harflerden tüm olası kombinasyonları oluştur.",
+    "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+    "organization": "Araştırma kaynağı",
+    "method": "Backtracking",
+    "doi": ""
+  },
+  {
+    "id": 161,
+    "category": "Metin ve bilgi işleme",
+    "title": "Basit joker karakterli kelime sözlüğü",
+    "description": "Kelime eklemeyi ve herhangi bir harfi temsil eden joker karakterle aramayı destekleyen bir sözlük geliştir.",
+    "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+    "organization": "Araştırma kaynağı",
+    "method": "Trie",
+    "doi": ""
+  },
+  {
+    "id": 162,
+    "category": "Metin ve bilgi işleme",
+    "title": "Sözlük kullanarak kelime köklerini yerleştirme",
+    "description": "Cümledeki kelimeleri sözlükte bulunan en kısa uygun kökleriyle değiştir.",
+    "url": "https://leetcode.com/problems/replace-words/",
+    "organization": "Araştırma kaynağı",
+    "method": "Trie",
+    "doi": ""
+  },
+  {
+    "id": 163,
+    "category": "Metin ve bilgi işleme",
+    "title": "E-ticaret arama kutusu için ürün önerileri",
+    "description": "Kullanıcının yazdığı her yeni harften sonra alfabetik sıraya göre uygun ürün önerileri göster.",
+    "url": "https://leetcode.com/problems/search-suggestions-system/",
+    "organization": "Araştırma kaynağı",
+    "method": "Trie / Sorting",
+    "doi": ""
+  },
+  {
+    "id": 164,
+    "category": "Metin ve bilgi işleme",
+    "title": "Sıkıştırılmış tekrar ifadelerini açma",
+    "description": "Tekrar sayıları ve köşeli parantezlerle kodlanmış bir metni özgün biçimine aç.",
+    "url": "https://leetcode.com/problems/decode-string/",
+    "organization": "Araştırma kaynağı",
+    "method": "Stack",
+    "doi": ""
+  },
+  {
+    "id": 165,
+    "category": "Metin ve bilgi işleme",
+    "title": "Bir metindeki büyük ve küçük harf çiftlerini temizleme",
+    "description": "Yan yana gelen aynı harfin büyük ve küçük biçimlerini silerek metni sadeleştir.",
+    "url": "https://leetcode.com/problems/make-the-string-great/",
+    "organization": "Araştırma kaynağı",
+    "method": "Stack",
+    "doi": ""
+  },
+  {
+    "id": 166,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "Merdivene farklı şekillerde çıkma sayısı",
+    "description": "Bir veya iki basamaklık adımlarla merdivenin sonuna kaç farklı biçimde çıkılabileceğini hesapla.",
+    "url": "https://leetcode.com/problems/climbing-stairs/",
+    "organization": "Araştırma kaynağı",
+    "method": "Dynamic Programming",
+    "doi": ""
+  },
+  {
+    "id": 167,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "En düşük enerjiyle merdiven çıkma",
+    "description": "Her basamağın enerji maliyeti verildiğinde merdivenin sonuna en düşük toplam maliyetle ulaş.",
+    "url": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+    "organization": "Araştırma kaynağı",
+    "method": "Dynamic Programming",
+    "doi": ""
+  },
+  {
+    "id": 168,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "Komşu depoları seçmeden en fazla ürün toplama",
+    "description": "Yan yana bulunan depoları birlikte seçmeden toplanabilecek en yüksek ürün miktarını hesapla.",
+    "url": "https://leetcode.com/problems/house-robber/",
+    "organization": "Araştırma kaynağı",
+    "method": "Dynamic Programming",
+    "doi": ""
+  },
+  {
+    "id": 169,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "En az madeni parayla hedef tutarı oluşturma",
+    "description": "Verilen madeni para değerleriyle hedef tutarı oluşturmak için gereken en az para sayısını bul.",
+    "url": "https://leetcode.com/problems/coin-change/",
+    "organization": "Araştırma kaynağı",
+    "method": "Dynamic Programming",
+    "doi": ""
+  },
+  {
+    "id": 170,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "Bir ızgarada olası yol sayısını hesaplama",
+    "description": "Sağa ve aşağı hareket ederek bir ızgaranın başlangıcından sonuna kaç farklı yol bulunduğunu hesapla.",
+    "url": "https://leetcode.com/problems/unique-paths/",
+    "organization": "Araştırma kaynağı",
+    "method": "Dynamic Programming",
+    "doi": ""
+  },
+  {
+    "id": 171,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "Engelli bir ızgarada olası yol sayısını hesaplama",
+    "description": "Engelli hücrelere uğramadan ızgaranın başlangıcından sonuna ulaşan yolların sayısını hesapla.",
+    "url": "https://leetcode.com/problems/unique-paths-ii/",
+    "organization": "Araştırma kaynağı",
+    "method": "Dynamic Programming",
+    "doi": ""
+  },
+  {
+    "id": 172,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "Maliyetli hücrelerde en ucuz rotayı bulma",
+    "description": "Her hücrenin maliyeti verilen bir tabloda sağa ve aşağı ilerleyerek en düşük toplam maliyetli yolu bul.",
+    "url": "https://leetcode.com/problems/minimum-path-sum/",
+    "organization": "Araştırma kaynağı",
+    "method": "Dynamic Programming",
+    "doi": ""
+  },
+  {
+    "id": 173,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "Üçgen biçimli yol ağında minimum toplam",
+    "description": "Üçgen biçiminde dizilen sayılarda komşu alt hücrelere ilerleyerek en küçük yol toplamını hesapla.",
+    "url": "https://leetcode.com/problems/triangle/",
+    "organization": "Araştırma kaynağı",
+    "method": "Dynamic Programming",
+    "doi": ""
+  },
+  {
+    "id": 174,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "En uzun artan alt diziyi bulma",
+    "description": "Bir dizide sırası korunarak seçilebilen en uzun kesin artan eleman grubunu bul.",
+    "url": "https://leetcode.com/problems/longest-increasing-subsequence/",
+    "organization": "Araştırma kaynağı",
+    "method": "Dynamic Programming",
+    "doi": ""
+  },
+  {
+    "id": 175,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "İki veri dizisinin en uzun ortak alt dizisini bulma",
+    "description": "İki dizide sıraları korunarak ortak seçilebilen en uzun eleman grubunu belirle.",
+    "url": "https://leetcode.com/problems/longest-common-subsequence/",
+    "organization": "Araştırma kaynağı",
+    "method": "Dynamic Programming",
+    "doi": ""
+  },
+  {
+    "id": 176,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "Bir toplamı en az tam kare ile oluşturma",
+    "description": "Bir pozitif tam sayıyı toplamı olarak ifade eden en az sayıda tam kareyi bul.",
+    "url": "https://leetcode.com/problems/perfect-squares/",
+    "organization": "Araştırma kaynağı",
+    "method": "Dynamic Programming",
+    "doi": ""
+  },
+  {
+    "id": 177,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "Bir ürün listesinin tüm alt kümelerini üretme",
+    "description": "Bir ürün listesinden seçilebilecek boş küme dahil bütün farklı alt kümeleri oluştur.",
+    "url": "https://leetcode.com/problems/subsets/",
+    "organization": "Araştırma kaynağı",
+    "method": "Backtracking",
+    "doi": ""
+  },
+  {
+    "id": 178,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "Bir sayı listesinin tüm sıralamalarını üretme",
+    "description": "Farklı sayılardan oluşan bir listenin mümkün olan bütün sıralamalarını üret.",
+    "url": "https://leetcode.com/problems/permutations/",
+    "organization": "Araştırma kaynağı",
+    "method": "Backtracking",
+    "doi": ""
+  },
+  {
+    "id": 179,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "Hedef toplamı veren ürün kombinasyonlarını bulma",
+    "description": "Verilen fiyatlardan hedef bütçeye tam ulaşan ürün kombinasyonlarını listele.",
+    "url": "https://leetcode.com/problems/combination-sum/",
+    "organization": "Araştırma kaynağı",
+    "method": "Backtracking",
+    "doi": ""
+  },
+  {
+    "id": 180,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "Bir dizideki eksik numarayı bulma",
+    "description": "Sıfırdan N'ye kadar olan sayılardan hangisinin dizide bulunmadığını belirle.",
+    "url": "https://leetcode.com/problems/missing-number/",
+    "organization": "Araştırma kaynağı",
+    "method": "XOR / Math",
+    "doi": ""
+  },
+  {
+    "id": 181,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "Tek kez görünen kayıt numarasını bulma",
+    "description": "Diğer tüm kayıtlar ikişer kez geçerken yalnızca bir kez görünen kayıt numarasını bul.",
+    "url": "https://leetcode.com/problems/single-number/",
+    "organization": "Araştırma kaynağı",
+    "method": "XOR",
+    "doi": ""
+  },
+  {
+    "id": 182,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "İki fiyatın toplamı hedef bütçeye eşit mi?",
+    "description": "Bir ürün listesinden toplam fiyatı hedef bütçeye eşit olan iki ürünün konumunu bul.",
+    "url": "https://leetcode.com/problems/two-sum/",
+    "organization": "Araştırma kaynağı",
+    "method": "HashMap",
+    "doi": ""
+  },
+  {
+    "id": 183,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "Üç sayının toplamının sıfır olduğu grupları bulma",
+    "description": "Bir sayı dizisinde toplamı sıfır olan tekrarsız üçlüleri listele.",
+    "url": "https://leetcode.com/problems/3sum/",
+    "organization": "Araştırma kaynağı",
+    "method": "Two Pointers",
+    "doi": ""
+  },
+  {
+    "id": 184,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "Bir dizideki sıfırları sona taşıma",
+    "description": "Sıfır olmayan elemanların sırasını koruyarak tüm sıfırları dizinin sonuna taşı.",
+    "url": "https://leetcode.com/problems/move-zeroes/",
+    "organization": "Araştırma kaynağı",
+    "method": "Two Pointers",
+    "doi": ""
+  },
+  {
+    "id": 185,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "En fazla su taşıyan kap tasarımı",
+    "description": "Farklı yüksekliklerdeki iki dikey çizgi arasından en fazla su tutabilecek çifti seç.",
+    "url": "https://leetcode.com/problems/container-with-most-water/",
+    "organization": "Araştırma kaynağı",
+    "method": "Two Pointers",
+    "doi": ""
+  },
+  {
+    "id": 186,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "K günlük en yüksek ortalama satış değerini bulma",
+    "description": "Ardışık K günlük satış aralıkları içinde ortalaması en yüksek olan aralığı hesapla.",
+    "url": "https://leetcode.com/problems/maximum-average-subarray-i/",
+    "organization": "Araştırma kaynağı",
+    "method": "Sliding Window",
+    "doi": ""
+  },
+  {
+    "id": 187,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "Hedef toplamı aşan en kısa alışveriş listesini bulma",
+    "description": "Pozitif fiyatlardan oluşan dizide toplamı hedef tutara ulaşan veya aşan en kısa kesintisiz bölümü bul.",
+    "url": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+    "organization": "Araştırma kaynağı",
+    "method": "Sliding Window",
+    "doi": ""
+  },
+  {
+    "id": 188,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "Bir sayıdaki bir değerini taşıyan bitleri sayma",
+    "description": "Bir tam sayının ikili gösteriminde kaç adet bir biti olduğunu hesapla.",
+    "url": "https://leetcode.com/problems/number-of-1-bits/",
+    "organization": "Araştırma kaynağı",
+    "method": "Bit Manipulation",
+    "doi": ""
+  },
+  {
+    "id": 189,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "Bir sayının ikinin kuvveti olup olmadığını kontrol etme",
+    "description": "Bir pozitif tam sayının ikinin herhangi bir tam sayı kuvvetine eşit olup olmadığını belirle.",
+    "url": "https://leetcode.com/problems/power-of-two/",
+    "organization": "Araştırma kaynağı",
+    "method": "Bit Manipulation",
+    "doi": ""
+  },
+  {
+    "id": 190,
+    "category": "Sayısal ve optimizasyon problemleri",
+    "title": "Bir tam sayının rakamlarını ters çevirme",
+    "description": "Bir tam sayının rakamlarını işaretini koruyarak ters sırada yaz ve taşma durumunu kontrol et.",
+    "url": "https://leetcode.com/problems/reverse-integer/",
+    "organization": "Araştırma kaynağı",
+    "method": "Math",
+    "doi": ""
+  },
+  {
+    "id": 191,
+    "category": "HackerRank uygulamaları",
+    "title": "Çorap çiftlerini eşleştirme",
+    "description": "Renklerine göre verilen çorapların kaç eşleşen çift oluşturduğunu hesapla.",
+    "url": "https://www.hackerrank.com/challenges/sock-merchant/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "HashMap",
+    "doi": ""
+  },
+  {
+    "id": 192,
+    "category": "HackerRank uygulamaları",
+    "title": "Yürüyüş sırasında geçilen vadileri sayma",
+    "description": "Yokuş yukarı ve aşağı adımlardan oluşan yürüyüşte deniz seviyesinin altında tamamlanan vadileri say.",
+    "url": "https://www.hackerrank.com/challenges/counting-valleys/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "Counting",
+    "doi": ""
+  },
+  {
+    "id": 193,
+    "category": "HackerRank uygulamaları",
+    "title": "Bulutlar arasında güvenli sıçrama",
+    "description": "Yasaklı bulutlara basmadan bir veya iki adımlık sıçramalarla sona en az hamlede ulaş.",
+    "url": "https://www.hackerrank.com/challenges/jumping-on-the-clouds/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "Greedy",
+    "doi": ""
+  },
+  {
+    "id": 194,
+    "category": "HackerRank uygulamaları",
+    "title": "Tekrarlanan metinde belirli harfin sayısını bulma",
+    "description": "Sonsuz tekrar eden örnek bir metnin ilk N karakterinde hedef harfin kaç kez geçtiğini hesapla.",
+    "url": "https://www.hackerrank.com/challenges/repeated-string/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "Math / String",
+    "doi": ""
+  },
+  {
+    "id": 195,
+    "category": "HackerRank uygulamaları",
+    "title": "Oyun sezonunda rekorların kırılma sayısını bulma",
+    "description": "Maç puanları geldikçe en yüksek ve en düşük puan rekorlarının kaç kez kırıldığını say.",
+    "url": "https://www.hackerrank.com/challenges/breaking-best-and-worst-records/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "Array",
+    "doi": ""
+  },
+  {
+    "id": 196,
+    "category": "HackerRank uygulamaları",
+    "title": "Çikolata parçalarının uygun toplamını bulma",
+    "description": "Ardışık belirli sayıda çikolata parçasının toplamının hedef değere eşit olduğu aralıkları say.",
+    "url": "https://www.hackerrank.com/challenges/the-birthday-bar/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "Sliding Window",
+    "doi": ""
+  },
+  {
+    "id": 197,
+    "category": "HackerRank uygulamaları",
+    "title": "Toplamı belirli sayıya bölünebilen çiftleri bulma",
+    "description": "Bir dizide toplamı verilen sayıya tam bölünen farklı indeks çiftlerinin sayısını hesapla.",
+    "url": "https://www.hackerrank.com/challenges/divisible-sum-pairs/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "Counting",
+    "doi": ""
+  },
+  {
+    "id": 198,
+    "category": "HackerRank uygulamaları",
+    "title": "Göç eden kuşların en sık görülen türünü bulma",
+    "description": "Gözlem listesindeki kuş türlerinden en sık görüleni belirle ve eşitlikte küçük tür numarasını seç.",
+    "url": "https://www.hackerrank.com/challenges/migratory-birds/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "HashMap",
+    "doi": ""
+  },
+  {
+    "id": 199,
+    "category": "HackerRank uygulamaları",
+    "title": "Restoran hesabını adil biçimde bölme",
+    "description": "Bir kişinin tüketmediği ürünleri hesaptan çıkararak adil ödeme tutarını hesapla.",
+    "url": "https://www.hackerrank.com/challenges/bon-appetit/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "Array",
+    "doi": ""
+  },
+  {
+    "id": 200,
+    "category": "HackerRank uygulamaları",
+    "title": "İki kangurunun aynı noktada buluşma kontrolü",
+    "description": "Farklı başlangıç konumları ve sıçrama mesafeleri olan iki kangurunun aynı adımda buluşup buluşamayacağını belirle.",
+    "url": "https://www.hackerrank.com/challenges/kangaroo/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "Math",
+    "doi": ""
+  },
+  {
+    "id": 201,
+    "category": "HackerRank uygulamaları",
+    "title": "Klavye ve USB alışverişinde bütçeyi en iyi kullanma",
+    "description": "Bütçeyi aşmadan alınabilecek bir klavye ve bir USB belleğin en yüksek toplam fiyatını bul.",
+    "url": "https://www.hackerrank.com/challenges/electronics-shop/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "Sorting / Two Pointers",
+    "doi": ""
+  },
+  {
+    "id": 202,
+    "category": "HackerRank uygulamaları",
+    "title": "İki kediden hangisinin fareye yakın olduğunu bulma",
+    "description": "Sayı doğrusu üzerindeki iki kediden hangisinin fareye önce ulaşacağını eşit hız varsayımıyla belirle.",
+    "url": "https://www.hackerrank.com/challenges/cats-and-a-mouse/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "Math",
+    "doi": ""
+  },
+  {
+    "id": 203,
+    "category": "HackerRank uygulamaları",
+    "title": "Bir oyunda şeker tüketimi ve ambalaj değişimi",
+    "description": "Verilen para ve ambalaj değişim kurallarıyla toplam kaç şeker tüketilebileceğini hesapla.",
+    "url": "https://www.hackerrank.com/challenges/chocolate-feast/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "Simulation",
+    "doi": ""
+  },
+  {
+    "id": 204,
+    "category": "HackerRank uygulamaları",
+    "title": "Sanal yarışmada oyuncu sıralaması güncelleme",
+    "description": "Yeni oyuncu puanları geldikçe eşit puanlara aynı sırayı veren bir sıralama tablosu oluştur.",
+    "url": "https://www.hackerrank.com/challenges/climbing-the-leaderboard/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "Binary Search",
+    "doi": ""
+  },
+  {
+    "id": 205,
+    "category": "HackerRank uygulamaları",
+    "title": "Oyuncakları ağırlık sınırına göre kutulara yerleştirme",
+    "description": "Bir kutudaki oyuncak ağırlıkları arasındaki fark en fazla dört olacak şekilde gereken en az kutu sayısını bul.",
+    "url": "https://www.hackerrank.com/challenges/priyanka-and-toys/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "Greedy",
+    "doi": ""
+  },
+  {
+    "id": 206,
+    "category": "HackerRank uygulamaları",
+    "title": "Bütçeyle en fazla oyuncak satın alma",
+    "description": "Sabit bütçeyle satın alınabilecek en fazla sayıda oyuncağı belirle.",
+    "url": "https://www.hackerrank.com/challenges/mark-and-toys/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "Greedy",
+    "doi": ""
+  },
+  {
+    "id": 207,
+    "category": "HackerRank uygulamaları",
+    "title": "Ekmek dağıtımında çift sayılı paylar oluşturma",
+    "description": "Komşu kişilere ekmek dağıtarak herkesin ekmek sayısını çift yapmak için gereken en az ekmek sayısını bul.",
+    "url": "https://www.hackerrank.com/challenges/fair-rations/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "Greedy",
+    "doi": ""
+  },
+  {
+    "id": 208,
+    "category": "HackerRank uygulamaları",
+    "title": "Şehirler arasındaki en uzak uzay istasyonu mesafesi",
+    "description": "Doğrusal şehir dizisinde her şehrin en yakın uzay istasyonuna uzaklığını bul ve en büyük uzaklığı hesapla.",
+    "url": "https://www.hackerrank.com/challenges/flatland-space-stations/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "Sorting",
+    "doi": ""
+  },
+  {
+    "id": 209,
+    "category": "HackerRank uygulamaları",
+    "title": "Bir metinde bütün alfabe harflerini kontrol etme",
+    "description": "Bir cümlenin İngilizce alfabesindeki 26 harfin tamamını içerip içermediğini kontrol et.",
+    "url": "https://www.hackerrank.com/challenges/pangrams/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "HashSet",
+    "doi": ""
+  },
+  {
+    "id": 210,
+    "category": "HackerRank uygulamaları",
+    "title": "Şifreli mesajı Sezar yöntemiyle dönüştürme",
+    "description": "Bir metindeki harfleri verilen kaydırma miktarına göre döngüsel olarak değiştirerek Sezar şifrelemesi uygula.",
+    "url": "https://www.hackerrank.com/challenges/caesar-cipher-1/problem",
+    "organization": "Araştırma kaynağı",
+    "method": "Modular Arithmetic",
+    "doi": ""
+  }
+]

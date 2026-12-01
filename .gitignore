@@ -1,0 +1,12 @@
+# Bu public klasörde özel öğrenci verileri BULUNMAMALIDIR.
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.key
+*.pem
+*.sqlite
+*students*
+*ogrenciler*
+*private*
+*ozel*

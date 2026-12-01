@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data:; font-src 'self'; style-src 'self'; script-src 'self' https://script.google.com https://script.googleusercontent.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com">
+  <title>YZM201 | Algoritma Analizi – Sunum Konusu Seçimi</title>
+  <meta name="description" content="İstanbul Gelişim Üniversitesi Yazılım Mühendisliği YZM201 Algoritma Analizi dönem sonu sunum konusu seçimi. Her öğrenci yalnızca bir konu seçebilir.">
+  <meta name="theme-color" content="#081c36">
+  <link rel="icon" href="assets/img/igu-logo.png">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261201-yzm201-v6">
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/api.js?v=6" defer></script>
+  <script src="assets/js/receipt.js?v=7" defer></script>
+  <script src="assets/js/app.js?v=20261201-yzm201-v8" defer></script>
+</head>
+<body>
+  <div class="preloader" id="preloader" role="status" aria-live="polite">
+    <div class="preload-card"><div class="preload-symbol">A</div><span class="preload-spinner"></span><strong>YZM201 Konu Seçimi</strong><span>Konular ve kayıt durumu hazırlanıyor…</span></div>
+  </div>
+  <div class="loading-overlay" id="savingOverlay" hidden role="status" aria-live="assertive"><div class="preload-card"><span class="preload-spinner"></span><strong>Kayıt doğrulanıyor</strong><span>Öğrenci bilgileri ve seçilen konu sunucuda kontrol ediliyor.</span><small>İşlem tamamlanmadan sayfayı yenilemeyin.</small></div></div>
+
+  <header class="hero" id="top">
+    <div class="hero-glow hero-glow-one" aria-hidden="true"></div><div class="hero-glow hero-glow-two" aria-hidden="true"></div>
+    <div class="shell">
+      <nav class="topbar" aria-label="Ders başlığı">
+        <div class="university"><img src="assets/img/igu-logo.png" alt="İstanbul Gelişim Üniversitesi logosu"><span class="university-rule"></span><span><strong>İSTANBUL GELİŞİM ÜNİVERSİTESİ</strong><small>YAZILIM MÜHENDİSLİĞİ</small></span></div>
+        <div class="course-badge"><span class="cyan-line"></span><b>YZM201</b><span class="badge-divider"></span><span>Dönem Sonu Sunum Projesi</span></div>
+      </nav>
+      <div class="hero-main">
+        <div class="hero-copy">
+          <div class="hero-kicker"><span class="kicker-dot"></span> YZM201 · DÖNEM SONU SUNUM PROJESİ</div>
+          <h1>ALGORİTMA <span>ANALİZİ</span></h1>
+          <div class="course-details">
+            <div><span class="detail-icon">&lt;/&gt;</span><b>Ders Kodu</b><span>YZM201</span></div>
+            <div><span class="detail-icon">▱</span><b>Bölüm</b><span>Yazılım Mühendisliği</span></div>
+            <div><span class="detail-icon">♙</span><b>Öğretim Üyesi</b><span>Dr. Öğr. Üyesi HAMİDULLAH TÜRKMEN</span></div>
+          </div>
+        </div>
+        <div class="os-art" aria-hidden="true">
+          <div class="code-float code-float-a">01011010<br>01100101<br>00111010</div>
+          <div class="code-float code-float-b">101101<br>001011</div>
+          <span class="art-tag art-kernel">O(n log n)</span><span class="art-tag art-process">graph</span><span class="art-tag art-thread">heap</span><span class="art-tag art-syscall">search</span>
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="os-stack stack-back"></div><div class="os-stack stack-mid"><span>⚙</span></div><div class="os-stack stack-front"><b>A</b></div>
+          <div class="art-shine"></div>
+        </div>
+      </div>
+      <div class="hero-section-title"><span></span><h2>Dönem Sonu Sunum Konusu Seçimi</h2></div>
+    </div>
+  </header>
+
+  <main class="shell page-main">
+    <section class="stats" aria-label="Konu seçim istatistikleri">
+      <div class="stat-card stat-blue"><span class="stat-icon">▱</span><div><strong id="statTotal">210</strong><span>Toplam konu</span></div></div>
+      <div class="stat-card stat-slate"><span class="stat-icon">✓</span><div><strong id="statTaken">—</strong><span>Seçildi</span></div></div>
+      <div class="stat-card stat-cyan"><span class="stat-icon">◈</span><div><strong id="statFree">—</strong><span>Boş konu</span></div></div>
+      <div class="stat-card stat-violet"><span class="stat-icon">♧</span><div><strong>202</strong><span>Toplam öğrenci</span></div></div>
+      <div class="stat-card stat-status"><span class="stat-icon">◉</span><div><strong id="statOpen">Önizleme</strong><span>Kayıt durumu</span></div></div>
+    </section>
+
+    <div class="system-banner" id="syncBanner" role="status" aria-live="polite"><span class="status-pulse"></span><strong id="syncTitle">Konu listesi yükleniyor…</strong><span id="syncDetails">Canlı kayıt için Google Apps Script bağlantısı gerekir.</span><button id="refreshBtn" type="button" aria-label="Konu listesini yenile">↻ Yenile</button></div>
+
+    <section class="week-panel" aria-label="Sunum haftaları"><div><b>11. Hafta</b><span>100 öğrenci</span></div><div><b>12. Hafta</b><span>102 öğrenci</span></div></section>
+    <section class="map-panel" aria-labelledby="mapTitle">
+      <div class="panel-dark-title"><div class="section-title"><span class="section-symbol">▦</span><h2 id="mapTitle">Konu Haritası</h2></div><span class="panel-subtitle">210 sunum konusunun durumunu görün, boş olanlardan birini seçin.</span></div>
+      <div class="map-inner">
+        <div class="topic-grid" id="topicMap" role="group" aria-label="1 ile 210 arasındaki konu haritası"></div>
+        <aside class="map-side">
+          <div class="legend"><div><span class="legend-swatch swatch-free"></span><span>Boş konular</span><b id="legendFree">—</b></div><div><span class="legend-swatch swatch-taken"></span><span>Seçildi</span><b id="legendTaken">—</b></div></div>
+          <div class="progress-ring" id="progressRing" role="img" aria-label="Boş konuların oranı"><div><strong id="ringPercent">—</strong><small>Boş</small></div></div>
+          <p class="map-note" id="mapNote">Kayıt durumu Google Sheets bağlantısından doğrulanır.</p>
+          <p class="map-hint">Mavi: uygun konu · Gri: alınmış konu</p>
+        </aside>
+      </div>
+    </section>
+
+    <div class="bottom-layout">
+      <section class="topics-panel" aria-labelledby="topicsTitle">
+        <div class="topics-heading"><span class="topic-heading-icon">▱</span><div><h2 id="topicsTitle">Sunum Konuları</h2><p>Yalnızca boş konular listelenir. Kaydedilen konu listeden kaldırılır.</p></div></div>
+        <div class="filters" id="filters" role="group" aria-label="Konu kategorileri"></div>
+        <div class="topics-toolbar"><div><b id="categoryName">Algoritma Analizi</b><span id="resultCount">210 boş konu</span></div><span class="available-only-note"><span class="status-dot"></span> Yalnızca boş konular</span></div>
+        <div class="topic-rows" id="topicRows" aria-live="polite"></div><div class="empty-message" id="emptyMessage" hidden>Bu filtrede uygun konu bulunamadı. Başka bir kategori seçin.</div>
+      </section>
+
+      <aside class="form-panel" id="registration" aria-labelledby="formTitle">
+        <div class="form-header"><div><span class="form-header-icon">✎</span><h2 id="formTitle">Kayıt Formu</h2></div><p>Seçtiğiniz sunum konusunu güvenli şekilde kaydedin.</p></div>
+        <form id="registerForm" autocomplete="off" novalidate>
+          <div class="form-intro">Her öğrenci yalnızca <b>bir konu</b> seçebilir. Kayıt işlemi Google Sheets üzerinde doğrulanır. Sunum haftanız öğrenci listesine göre otomatik belirlenir.</div>
+          <label for="studentNo">Öğrenci numarası</label><input required id="studentNo" name="studentNo" inputmode="numeric" pattern="[0-9]{7,12}" maxlength="12" placeholder="Örn. 250411xxx" autocomplete="off">
+          <div class="form-two"><div><label for="firstName">Ad</label><input required id="firstName" name="firstName" maxlength="75" placeholder="Adınız" autocomplete="off"></div><div><label for="lastName">Soyad</label><input required id="lastName" name="lastName" maxlength="75" placeholder="Soyadınız" autocomplete="off"></div></div>
+          <div class="choice-placeholder" id="choicePlaceholder" role="status"><span class="choice-placeholder-icon">◌</span><span><strong>Henüz konu seçilmedi</strong><small>Yukarıdaki haritadan veya boş konu listesinden bir konu seçin.</small></span></div>
+          <div class="selection-preview" id="selectionPreview" role="status" hidden><span>✓ KONU SEÇİME HAZIR</span><strong id="previewTitle"></strong><small>Konu, “Konuyu kaydet” işlemi başarılı olduğunda kesinleşir.</small><button type="button" id="clearChoice">Başka konu seç</button></div>
+          <label class="consent"><input type="checkbox" id="consent" required><span>Seçtiğim konuyu onaylıyorum. Kaydettikten sonra başka bir konu seçemeyeceğimi kabul ediyorum.</span></label>
+          <button class="submit-button" id="registerButton" type="submit" disabled><span>✓</span> Konuyu kaydet</button>
+          <div class="form-feedback" id="feedback" role="alert" aria-live="assertive" hidden></div>
+          <section class="receipt-panel" id="receiptPanel" hidden aria-live="polite">
+            <strong>✓ Konu seçim belgeniz hazır</strong><p id="receiptSummary"></p>
+            <button class="submit-button" type="button" id="downloadReceipt">↓ PDF belgesini indir</button>
+            <small id="pdfStatus" role="status">Belgenizi saklayınız.</small>
+            <button type="button" class="receipt-secondary" id="clearReceipt">Belgeyi ekrandan kaldır</button>
+          </section>
+          <div class="form-security"><span>⌁</span> Öğrenci numarası, ad ve soyad özel ders listesiyle sunucuda doğrulanır.</div>
+        </form>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="shell footer-inner"><span class="footer-quote-mark">“</span><p>İyi bir araştırma, <em>iyi bir anlatımla</em> tamamlanır.</p><span class="footer-line"></span><small>İstanbul Gelişim Üniversitesi · Yazılım Mühendisliği · YZM201</small></div></footer>
+</body>
+</html>
